@@ -1,0 +1,44 @@
+{
+  "enable": {
+    "description": "总开关",
+    "type": "bool",
+    "default": true
+  },
+  "vote_threshold": {
+    "description": "投票达到多少票后立即裁决（默认 5）",
+    "type": "int",
+    "default": 5
+  },
+  "vote_window_seconds": {
+    "description": "投票监听窗口（秒，默认 300）",
+    "type": "int",
+    "default": 300
+  },
+  "option_durations_minutes": {
+    "description": "A~G 各选项默认时长（分钟，逗号分隔）",
+    "type": "string",
+    "default": "5,15,30,60,120,600,1200",
+    "hint": "依次对应 A 警告、B 撤回、C 撤回并警告、D 禁言、E 撤回并禁言、F 禁言并警告、G 撤回并禁言并警告"
+  },
+  "judge_provider_id": {
+    "description": "AI 判断用的模型（留空=会话默认模型）",
+    "type": "string",
+    "default": ""
+  },
+  "caption_provider_id": {
+    "description": "引用图片转述用的视觉模型（留空=跳过图片理解）",
+    "type": "string",
+    "default": "",
+    "hint": "填写你自己的视觉模型 Provider ID；留空则跳过图片理解"
+  },
+  "protect_admins": {
+    "description": "管理员/群主不可被裁决",
+    "type": "bool",
+    "default": true
+  },
+  "recall_quoted": {
+    "description": "允许机器人撤回被举报消息",
+    "type": "bool",
+    "default": true
+  }
+}

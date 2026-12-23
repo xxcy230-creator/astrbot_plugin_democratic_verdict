@@ -1,0 +1,6 @@
+name: astrbot_plugin_democratic_verdict
+display_name: 民主裁决惩戒系统
+desc: 群友引用违规消息发起裁决/撤回请求，AI 初步判断后由群友民主投票（A~G 处置方案）决定警告/撤回/禁言，达到票数阈值或监听窗口结束自动执行。
+version: v1.0.0
+author: xxcy230-creator
+astrbot_version: ">=4.0.0"
